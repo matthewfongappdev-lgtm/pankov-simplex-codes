@@ -1,5 +1,7 @@
 # Disjoint dual line triples for binary simplex codes (Pankov's Problem 13)
 
+Zenodo (permanent record of the note): [doi.org/10.5281/zenodo.25424141](https://doi.org/10.5281/zenodo.25424141)
+
 Note: [PDF](paper/Fong-Pankov-Problem-13.pdf). Lean 4 proof by Matthew Fong (Tonbridge School, Tonbridge, UK), December 2026.
 
 **Source.** M. Pankov, arXiv:2612.19707, Problem 13.
